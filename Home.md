@@ -1,4 +1,4 @@
-# Commands #
+## Commands
 
 - `/timer` (configure the timer)
   - `start` (start the timer)
