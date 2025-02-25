@@ -1,8 +1,12 @@
 ## Commands
 
 - `/timer` (configure the timer)
-  - `start` (start the timer)
-  - `pause` (stop the timer, you can run it with the start argument)
-  - `reset` (set time ro 0)
-  - `set [TIME]` (set the timer to the given time)
+  - `start/enable` (start the timer)
+  - `stop/pause` (stop the timer. You can start it again with the start argument)
+  - `reset` (set time to 0)
+  - `set [TIME]` (sets the timer to the given time)
+  - `toggle` (toggles the timer on/off)
+  - `visibility` (toggles the global visibility of the timer)
+  - `up/down` (changes the timer to count up/down)
+  - `color` (changes the color of the timer to on of the shown once)
 - `//` (simple version of "/timer start" and "/timer stop"), (toggle the timer)
